@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danna's Rest Café | Primavera, Surco</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        .menu-card {
+            transition: all 0.3s ease;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .testimonial-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation - Usability & Conventions -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-xl font-bold text-gray-800">DANNA'S REST CAFÉ</h1>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                        <a href="#inicio" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Inicio</a>
+                        <a href="#menu" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Menú</a>
+                        <a href="#galeria" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Galería</a>
+                        <a href="#ubicacion" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Ubicación</a>
+                        <a href="#contacto" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Contacto</a>
+                    </div>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button class="text-gray-600">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Simplicity & User Centric -->
+    <section id="inicio" class="hero-gradient text-white pt-24 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">DANNA'S REST CAFÉ</h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">Donde la comida criolla, italiana y mediterránea se encuentran</p>
+                <p class="text-lg mb-8">📍 Av. Primavera 2088, Surco</p>
+                
+                <!-- Trust Indicators - Credibility -->
+                <div class="flex justify-center space-x-6 mb-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold">⭐ 4.8</div>
+                        <div class="text-sm">Google Reviews</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold">🍽️ 200+</div>
+                        <div class="text-sm">Platos servidos diariamente</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold">⏰ 7:00-22:00</div>
+                        <div class="text-sm">Horario de atención</div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center space-x-4">
+                    <a href="#menu" class="bg-white text-pink-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        Ver Menú
+                    </a>
+                    <a href="#reservas" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-pink-600 transition-colors">
+                        Reservar Mesa
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section - User Centric Design -->
+    <section id="menu" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nuestro Menú</h2>
+                <p class="text-xl text-gray-600">Descubre nuestra variedad de platos peruanos, italianos y mediterráneos</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Peruvian Food -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-card">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <span class="text-2xl">🇵🇪</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">Comida Criolla</h3>
+                    <div class="space-y-4">
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Lomo Saltado</h4>
+                                <span class="text-red-600 font-semibold">S/ 38</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Clásico peruano con carne, papas y arroz</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Ceviche Mixto</h4>
+                                <span class="text-red-600 font-semibold">S/ 42</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Pescado fresco con limón y camote</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Aji de Gallina</h4>
+                                <span class="text-red-600 font-semibold">S/ 35</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Pollo deshilachado en salsa de ají amarillo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Italian Food -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-card">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <span class="text-2xl">🇮🇹</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">Cocina Italiana</h3>
+                    <div class="space-y-4">
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Ravioles de Alcachofa</h4>
+                                <span class="text-red-600 font-semibold">S/ 45</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Con salsa de parmesano y nueces</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Lasagna Bolognesa</h4>
+                                <span class="text-red-600 font-semibold">S/ 40</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Tradicional lasagna con carne y queso</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Risotto Funghi</h4>
+                                <span class="text-red-600 font-semibold">S/ 38</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Risotto cremoso con hongos silvestres</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mediterranean Food -->
+                <div class="bg-gray-50 rounded-xl p-6 menu-card">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <span class="text-2xl">🌊</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">Mediterráneo</h3>
+                    <div class="space-y-4">
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Pescado al Limón</h4>
+                                <span class="text-red-600 font-semibold">S/ 48</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Filete de pescado con salsa de limón</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Tagine Marroquí</h4>
+                                <span class="text-red-600 font-semibold">S/ 42</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Estofado tradicional con especias</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-semibold text-gray-800">Hummus con Pita</h4>
+                                <span class="text-red-600 font-semibold">S/ 28</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Puré de garbanzos con pan árabe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promotions - User Centric -->
+            <div class="mt-16 bg-yellow-50 rounded-xl p-8 text-center">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">🎉 Happy Hour Especial</h3>
+                <p class="text-lg text-gray-700 mb-4">Todos los días de 17:00 a 19:00</p>
+                <p class="text-xl font-bold text-red-600">2x1 en Tragos Seleccionados</p>
+                <p class="text-sm text-gray-600 mt-2">*Aplican restricciones</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Simplicity -->
+    <section id="galeria" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nuestra Galería</h2>
+                <p class="text-xl text-gray-600">Momentos y sabores que nos definen</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1f0a0422-bdb4-4d20-b477-56fd173c90a7.png" alt="Lomo saltado peruano con papas fritas y arroz servido en plato blanco sobre mesa de madera" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7068afdf-df45-491e-98de-a49b06ea369f.png" alt="Ravioles de alcachofa con salsa cremosa de parmesano y nueces tostadas" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/843b8e90-d49b-4c52-83d0-455106bbeb6b.png" alt="Ceviche mixto peruano con pescado fresco, camote y choclo en plato tradicional" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5e4b4648-19c7-41d3-b5b9-643a3c64370d.png" alt="Interior acogedor del restaurante Danna's con mesas de madera y iluminación cálida" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6d1126a9-f4bc-4022-a23a-709a89e2865f.png" alt="Pescado al limón con vegetales asados y hierbas frescas en presentación elegante" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1fe2f5aa-f68e-4821-b63f-8c18fa444eb9.png" alt="Cocteles coloridos del happy hour con decoraciones tropicales y frutas frescas" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/794c228d-135f-4b26-a180-4a2b2a8f7c4e.png" alt="Lasagna bolognesa recién horneada con capas de pasta, carne y queso derretido" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="rounded-lg overflow-hidden">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5c077d38-55a1-460d-ab95-6f089569d8ec.png" alt="Hummus casero con pan pita tostado y aceite de oliva en bowl de cerámica" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours - Usability -->
+    <section id="ubicacion" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Ubicación y Horarios</h2>
+                    
+                    <!-- Location Info - Credibility -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">📍 Dirección</h3>
+                        <p class="text-gray-600 mb-2">Av. Primavera 2088</p>
+                        <p class="text-gray-600">Santiago de Surco, Lima</p>
+                    </div>
+
+                    <!-- Hours - User Centric -->
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">⏰ Horario de Atención</h3>
+                        <div class="space-y-2 text-gray-600">
+                            <p>Lunes a Viernes: 7:00 AM - 10:00 PM</p>
+                            <p>Sábados: 8:00 AM - 11:00 PM</p>
+                            <p>Domingos: 9:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact - Credibility -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">📞 Contacto</h3>
+                        <div class="space-y-2 text-gray-600">
+                            <p>Teléfono: (01) 123-4567</p>
+                            <p>WhatsApp: +51 987 654 321</p>
+                            <p>Email: info@dannascafe.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="bg-gray-100 rounded-xl p-6">
+                    <div class="bg-gray-200 rounded-lg h-64 flex items-center justify-center">
+                        <p class="text-gray-600">Mapa interactivo de Google Maps</p>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                            🗺️ Ver en Google Maps
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials - Credibility -->
+    <section class="testimonial-gradient text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Lo que dicen nuestros clientes</h2>
+                <p class="text-xl opacity-90">Experiencias reales de quienes nos visitan</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">⭐</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">María López</h4>
+                            <p class="text-sm opacity-80">Cliente frecuente</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-90">"El mejor lomo saltado de Surco. La atención es excelente y los precios son justos. ¡Siempre volvemos!"</p>
+                </div>
+
+                <div class="bg-white bg-opacity-10 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">⭐</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Carlos Rodríguez</h4>
+                            <p class="text-sm opacity-80">Primera visita</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-90">"Quedé impresionado con la variedad del menú. Probé los ravioles de alcachofa y fueron increíbles."</p>
+                </div>
+
+                <div class="bg-white bg-opacity-10 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">⭐</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Ana Mendoza</h4>
+                            <p class="text-sm opacity-80">Celebración familiar</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-90">"Perfecto para celebraciones. El ambiente es acogedor y la comida siempre llega perfecta. Muy recomendado."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations - User Centric -->
+    <section id="reservas" class="py-20 bg-white">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Reserva tu Mesa</h2>
+                <p class="text-xl text-gray-600">Asegura tu lugar y disfruta de la mejor experiencia</p>
+            </div>
+
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nombre completo</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Tu nombre">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Teléfono</label>
+                        <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="+51 999 888 777">
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Fecha</label>
+                        <input type="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Hora</label>
+                        <input type="time" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Número de personas</label>
+                    <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        <option>1 persona</option>
+                        <option>2 personas</option>
+                        <option>3 personas</option>
+                        <option>4 personas</option>
+                        <option>5+ personas</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Mensaje adicional (opcional)</label>
+                    <textarea class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" rows="4" placeholder="Alguna preferencia o requerimiento especial..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                    Confirmar Reserva
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer - Completeness -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">DANNA'S REST CAFÉ</h3>
+                    <p class="text-gray-400">Donde los sabores del Perú, Italia y el Mediterráneo se encuentran en perfecta armonía.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Horario</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lun-Vie: 7:00-22:00</li>
+                        <li>Sáb: 8:00-23:00</li>
+                        <li>Dom: 9:00-21:00</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contacto</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📍 Av. Primavera 2088, Surco</li>
+                        <li>📞 (01) 123-4567</li>
+                        <li>✉️ info@dannascafe.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Síguenos</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white">Instagram</a>
+                        <a href="#" class="text-gray-400 hover:text-white">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 Danna's Rest Café. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
